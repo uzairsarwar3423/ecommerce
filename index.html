@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Mini E-Commerce Store</title>
+    <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+    <header>
+        <h1>Mini Store</h1>
+        <div class="search-cart-container">
+            <input type="text" id="searchInput" placeholder="Search products..." />
+            <div id="cartSummary" class="cart-summary">
+                <span id="cartCount">0</span> items | $<span id="cartTotal">0.00</span>
+                <button id="checkoutBtn">Checkout</button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section id="filters">
+            <label for="categoryFilter">Filter by Category:</label>
+            <select id="categoryFilter">
+                <option value="all">All</option>
+            </select>
+        </section>
+
+        <section id="productList" class="product-list">
+            <!-- Dynamic product cards will be injected here -->
+        </section>
+    </main>
+
+    <section id="checkoutSummary" class="checkout-summary hidden">
+        <h2>Checkout Summary</h2>
+        <ul id="checkoutItems"></ul>
+        <p>Total Items: <span id="checkoutTotalCount">0</span></p>
+        <p>Total Price: $<span id="checkoutTotalPrice">0.00</span></p>
+        <button id="closeCheckoutBtn">Close</button>
+    </section>
+
+    <script type="module" src="./main.js"></script>
+</body>
+</html>
